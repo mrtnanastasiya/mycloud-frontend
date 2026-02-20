@@ -1,0 +1,145 @@
+/* src/pages/AdminPage/AdminPage.css */
+
+.admin {
+  padding: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.admin__title {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #2c3e50;
+}
+
+.admin__error-box {
+  background-color: #fff5f5;
+  border-left: 4px solid #e74c3c;
+  padding: 1rem;
+  border-radius: 4px;
+  margin-bottom: 1.5rem;
+  color: #c0392b;
+}
+
+.admin__table-container {
+  overflow-x: auto;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.admin__table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 800px;
+}
+
+.admin__table th,
+.admin__table td {
+  padding: 1rem;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+.admin__table th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.admin__table tr:hover td {
+  background-color: #f8f9fa;
+}
+
+.admin__input {
+  padding: 4px 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.admin__button {
+  padding: 4px 8px;
+  margin: 2px;
+  cursor: pointer;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: white;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+
+.admin__button:hover {
+  background-color: #f1f3f5;
+  border-color: #3498db;
+}
+
+.admin__button--files {
+  background-color: #3498db;
+  color: white;
+  border-color: #3498db;
+}
+
+.admin__button--files:hover {
+  background-color: #2980b9;
+}
+
+.admin__button--save {
+  background-color: #27ae60;
+  color: white;
+  border-color: #27ae60;
+}
+
+.admin__button--save:hover {
+  background-color: #219653;
+}
+
+.admin__button--cancel {
+  background-color: #e74c3c;
+  color: white;
+  border-color: #e74c3c;
+}
+
+.admin__button--cancel:hover {
+  background-color: #c0392b;
+}
+
+.admin__button--edit {
+  background-color: #f39c12;
+  color: white;
+  border-color: #f39c12;
+}
+
+.admin__button--edit:hover {
+  background-color: #e67e22;
+}
+
+.admin__button--delete {
+  background-color: #e74c3c;
+  color: white;
+  border-color: #e74c3c;
+}
+
+.admin__button--delete:hover {
+  background-color: #c0392b;
+}
+
+/* Стили для страницы "Доступ запрещён" */
+.admin__access-denied {
+  text-align: center;
+  padding: 3rem 1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.admin__access-denied h2 {
+  font-size: 2rem;
+  color: #e74c3c;
+  margin-bottom: 1rem;
+}
+
+.admin__access-denied p {
+  color: #7f8c8d;
+  font-size: 1.1rem;
+}
+

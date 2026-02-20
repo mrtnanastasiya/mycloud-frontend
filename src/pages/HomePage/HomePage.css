@@ -1,0 +1,151 @@
+/* src/pages/HomePage/HomePage.css */
+
+.home {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f5f7fa;
+  padding: 2rem;
+}
+
+.home__content {
+  max-width: 800px;
+  text-align: center;
+  width: 100%;
+}
+
+.home__title {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  color: #2c3e50;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.home__subtitle {
+  font-size: 1.5rem;
+  margin-bottom: 3rem;
+  color: #7f8c8d;
+  line-height: 1.4;
+}
+
+.home__features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.home__feature {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.home__feature:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.home__feature h3 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  color: #2c3e50;
+  font-size: 1.5rem;
+}
+
+.home__feature p {
+  margin: 0;
+  color: #7f8c8d;
+  line-height: 1.6;
+}
+
+.home__cta {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.home__button {
+  padding: 1rem 2rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  display: inline-block;
+  text-align: center;
+  transition: all 0.3s;
+}
+
+.home__button--primary {
+  background-color: #3498db;
+  color: white;
+  border: none;
+}
+
+.home__button--primary:hover {
+  background-color: #2980b9;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.home__button--secondary {
+  background-color: white;
+  color: #3498db;
+  border: 2px solid #3498db;
+}
+
+.home__button--secondary:hover {
+  background-color: #f8f9fa;
+  border-color: #2980b9;
+  color: #2980b9;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.home__footer {
+  color: #7f8c8d;
+  margin-top: 2rem;
+  font-size: 1rem;
+}
+
+.home__link {
+  color: #3498db;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.home__link:hover {
+  text-decoration: underline;
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 768px) {
+  .home__title {
+    font-size: 2.5rem;
+  }
+  
+  .home__subtitle {
+    font-size: 1.2rem;
+  }
+  
+  .home__cta {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .home__button {
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  .home__features {
+    grid-template-columns: 1fr;
+  }
+}
+
